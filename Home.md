@@ -1,4 +1,4 @@
-Welcome to the SisuiZero wiki!
+ようこそ、SISUIのZEROサーバープラグインのページへ！
 
 | table of contents |
 |:------------------|
