@@ -1,5 +1,5 @@
 ようこそ、SISUIのZEROサーバープラグインのページへ！
 
-| table of contents |
+| コンテンツ |
 |:------------------|
 | [Plugins](https://github.com/NextSIsui/SisuiZero/wiki/Plugins)|
